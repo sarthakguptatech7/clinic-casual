@@ -1,26 +1,83 @@
 @import "tailwindcss";
 
+@theme {
+  --color-background-white: #F7F8F6;
+  --color-off-black: #1C1C1E;
+  --color-leaf-green: #4CAF72;
+  --color-soft-green: #E8F5EC;
+  --color-muted-sage: #8DAF8D;
+  --color-cool-grey: #F0F0EE;
+  --color-warm-amber: #F5A623;
+  --color-pure-white: #FFFFFF;
+
+  --radius-large: 20px;
+  --radius-small: 12px;
+  --radius-pill: 100px;
+  
+  --shadow-soft: 0 4px 24px rgba(0,0,0,0.06);
+  --shadow-btn: 0 2px 8px rgba(0,0,0,0.08);
+  --shadow-glow: 0 8px 24px rgba(76,175,114,0.12);
+  --shadow-strong: 0 8px 40px rgba(76,175,114,0.15);
+  
+  --font-jakarta: var(--font-jakarta), sans-serif;
+  --font-inter: var(--font-inter), sans-serif;
+  --font-mono: var(--font-mono), monospace;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background-white: #F7F8F6;
+  --off-black: #1C1C1E;
+  --leaf-green: #4CAF72;
+  --soft-green: #E8F5EC;
+  --muted-sage: #8DAF8D;
+  --cool-grey: #F0F0EE;
+  --warm-amber: #F5A623;
+  --pure-white: #FFFFFF;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+@utility glass-nav {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@utility shadow-soft {
+  box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+}
+
+@utility shadow-btn {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+@utility shadow-glow {
+  box-shadow: 0 8px 24px rgba(76,175,114,0.12);
+}
+
+@utility shadow-strong {
+  box-shadow: 0 8px 40px rgba(76,175,114,0.15);
+}
+
+@utility no-scrollbar {
+  &::-webkit-scrollbar {
+    display: none;
   }
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@utility custom-scrollbar {
+  &::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  &:hover::-webkit-scrollbar-thumb {
+    background: var(--color-leaf-green);
+  }
+  &::-webkit-scrollbar-track {
+    background: transparent; 
+  }
+  &::-webkit-scrollbar-thumb {
+    background: transparent; 
+    border-radius: 6px;
+  }
 }
