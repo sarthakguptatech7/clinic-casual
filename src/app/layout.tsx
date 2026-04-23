@@ -6,6 +6,7 @@ import CustomCursor from "@/components/ui/CustomCursor";
 import Navbar from "@/components/ui/Navbar";
 import Footer from "@/components/ui/Footer";
 import FloatingWhatsApp from "@/components/ui/FloatingWhatsApp";
+import AskDrAI from "@/components/ui/AskDrAI";
 
 const jakarta = Plus_Jakarta_Sans({ 
   subsets: ["latin"],
@@ -45,6 +46,7 @@ export default function RootLayout({
           </main>
           <Footer />
           <FloatingWhatsApp />
+          <AskDrAI />
         </SmoothScrolling>
       </body>
     </html>
